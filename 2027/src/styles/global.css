@@ -1086,6 +1086,28 @@ a.card:hover {
 .organizer-links a:hover { color: var(--accent); }
 .organizer-links .pa-icon { width: 20px; height: 20px; }
 
+/* Program Committee — a flat, alphabetical roster flowing down four columns. */
+.committee { padding-bottom: clamp(64px, 6vw, 96px); }
+.committee .section-title { margin-bottom: 32px; }
+.committee-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 4;
+  column-gap: clamp(24px, 3vw, 48px);
+}
+.committee-person {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 16px;
+  break-inside: avoid;
+  line-height: 1.35;
+}
+.committee-organization { color: var(--muted); font-size: 0.9em; }
+@media (max-width: 1100px) { .committee-list { columns: 3; } }
+@media (max-width: 800px) { .committee-list { columns: 2; } }
+@media (max-width: 480px) { .committee-list { columns: 1; } }
+
 /* Detail-page title — extra top margin to separate it from the tag above,
    and looser line-height so multi-line titles don't cramp. */
 .detail-title { margin: 28px 0 16px; line-height: 1.1; }
@@ -1164,6 +1186,48 @@ del .home-intro-word {
 .prose { max-width: 700px; }
 .prose :is(h2, h3) { margin-top: 28px; }
 .prose a { text-decoration: underline; }
+.prose strong { color: var(--accent); }
+/* Links to a section further down the same page (href="#…") get the
+   pixelarticons arrow-down, drawn as a mask so it follows the link color. */
+.prose a[href^="#"]::after {
+  content: '';
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: 0.2em;
+  vertical-align: -0.12em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 12h6v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h6V4h2v8Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 12h6v2h-2v2h-2v2h-2v2h-2v-2H9v-2H7v-2H5v-2h6V4h2v8Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+/* Tables (e.g. registration fees). Wide tables scroll inside their own box on
+   narrow screens instead of widening the page. */
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 16px 0 24px;
+  font-variant-numeric: tabular-nums;
+}
+.prose :is(th, td) {
+  padding: 10px 20px 10px 0;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+.prose th {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.prose td:not(:first-child) { white-space: nowrap; }
+@media (max-width: 600px) {
+  .prose :is(th, td) { padding-right: 12px; }
+  .prose th { font-size: 12px; }
+}
 
 .back-link {
   display: inline-flex;

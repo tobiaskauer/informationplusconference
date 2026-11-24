@@ -112,6 +112,15 @@ const homepageLayout = defineCollection({
             groups: z.array(organizerGroup).default([]),
           }),
           z.object({
+            _template: z.literal('committee'),
+            enabled: z.boolean().default(true),
+            heading: z.string(),
+            description: z.string().optional(),
+            people: z
+              .array(z.object({ name: z.string(), organization: z.string().optional() }))
+              .default([]),
+          }),
+          z.object({
             _template: z.literal('speakers'),
             enabled: z.boolean().default(true),
           }),
@@ -189,6 +198,7 @@ const registrationPage = defineCollection({
   schema: z.object({
     name: z.string(),
     intro: z.string().optional(),
+    keyDates: z.array(z.object({ label: z.string(), date: z.string() })).default([]),
     cta: z
       .object({ label: z.string().optional(), href: z.string().optional() })
       .optional(),

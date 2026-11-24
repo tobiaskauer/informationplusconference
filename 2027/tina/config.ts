@@ -552,6 +552,61 @@ export default defineConfig({
                 ],
               },
               {
+                name: 'committee',
+                label: 'Program Committee',
+                ui: {
+                  itemProps: (item) => ({
+                    label: `${item?.enabled === false ? 'Hidden: ' : ''}${item?.heading || 'Program Committee'}`,
+                  }),
+                },
+                fields: [
+                  {
+                    type: 'boolean',
+                    name: 'enabled',
+                    label: 'Show on homepage',
+                    description: 'Turn this off to hide the section without deleting its content.',
+                  },
+                  {
+                    type: 'string',
+                    name: 'heading',
+                    label: 'Section heading',
+                    required: true,
+                  },
+                  {
+                    type: 'string',
+                    name: 'description',
+                    label: 'Supporting text',
+                    description: 'Optional. Displayed directly below the section heading.',
+                    ui: { component: 'textarea' },
+                  },
+                  {
+                    type: 'object',
+                    name: 'people',
+                    label: 'Members',
+                    description: 'Shown in four columns, in this order (alphabetical by surname by default).',
+                    list: true,
+                    ui: {
+                      itemProps: (item) => ({
+                        label: item?.name || 'Member',
+                      }),
+                    },
+                    fields: [
+                      {
+                        type: 'string',
+                        name: 'name',
+                        label: 'Full name',
+                        required: true,
+                      },
+                      {
+                        type: 'string',
+                        name: 'organization',
+                        label: 'Affiliation',
+                      },
+                    ],
+                  },
+                ],
+              },
+              {
                 name: 'speakers',
                 label: 'Speakers',
                 ui: {
@@ -815,6 +870,23 @@ export default defineConfig({
             name: 'intro',
             label: 'Intro',
             ui: { component: 'textarea' },
+          },
+          {
+            type: 'object',
+            name: 'keyDates',
+            label: 'Key dates',
+            list: true,
+            ui: { itemProps: (item) => ({ label: item?.label || 'Date' }) },
+            fields: [
+              { type: 'string', name: 'label', label: 'Label', required: true },
+              {
+                type: 'string',
+                name: 'date',
+                label: 'Date',
+                description: 'Free text, e.g. "1 February – 9 April 2027".',
+                required: true,
+              },
+            ],
           },
           {
             type: 'object',

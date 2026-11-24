@@ -201,6 +201,25 @@ const homepageSections = (homepageLayout?.data.sections ?? []).filter(
         </section>
       )}
 
+      {section._template === 'committee' && section.people.length > 0 && (
+        <section class="committee" data-reveal-section>
+          <h2 class="section-title"><Icon name="users" />{section.heading}</h2>
+          {section.description && (
+            <p class="organizer-description">{section.description}</p>
+          )}
+          <ul class="committee-list">
+            {section.people.map((person) => (
+              <li class="committee-person">
+                <span class="committee-name">{person.name}</span>
+                {person.organization && (
+                  <span class="committee-organization">{person.organization}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {section._template === 'speakers' && speakerShowcase.length > 0 && (
         <section data-reveal-section>
           <h2 class="section-title"><Icon name="megaphone" />{featured.length ? 'Featured speakers' : 'Speakers'}</h2>

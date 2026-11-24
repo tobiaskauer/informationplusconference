@@ -9,6 +9,7 @@ import { isExternal, resolveHref } from '../lib/url';
 const page = await getEntry('registrationPage', 'main');
 const { Content } = page ? await render(page) : { Content: null };
 const intro = page?.data.intro?.trim();
+const keyDates = page?.data.keyDates ?? [];
 const ctaLabel = page?.data.cta?.label?.trim();
 const ctaHref = page?.data.cta?.href?.trim();
 ---
@@ -19,6 +20,18 @@ const ctaHref = page?.data.cta?.href?.trim();
   <h1>Registration</h1>
 
   {intro && <p class="registration-intro">{intro}</p>}
+
+  {/* Same metadata row as the call pages. */}
+  {keyDates.length > 0 && (
+    <div class="meta-list registration-dates">
+      {keyDates.map((item) => (
+        <span class="meta-item">
+          <Icon name="calendar" />
+          <span>{item.label}: {item.date}</span>
+        </span>
+      ))}
+    </div>
+  )}
 
   {Content && (
     <div class="prose">
@@ -48,4 +61,6 @@ const ctaHref = page?.data.cta?.href?.trim();
     font-size: clamp(22px, 18px + 0.8vw, 30px);
     line-height: 1.45;
   }
+  .registration-dates :global(.meta-item) { align-items: flex-start; }
+  .registration-dates :global(.meta-item .pa-icon) { margin-top: 0.1em; }
 </style>
