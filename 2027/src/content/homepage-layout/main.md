@@ -173,7 +173,7 @@ sections:
       - name: Lachlan Kermode
         organization: "Brown University"
       - name: Andy Kirk
-        organization: "Visualising Data IE Ltd"
+        organization: "Visualising Data Ltd"
       - name: Doris Kosminsky
         organization: "Universidade Federal do Rio de Janeiro"
       - name: Maarten Lambrechts
@@ -253,9 +253,9 @@ sections:
       - name: Ginevra Terenghi
         organization: SUPSI
       - name: Claudia Tomateo
-        organization: "Massachusetts Institute of Technology"
+        organization: "Massachusetts Institute of Technology / Parsons School of Design, The New School"
       - name: Jan Willem Tulp
-        organization: "TULP interactive"
+        organization: "TULP interactive / Frameshift Design"
       - name: Rupesh Vyas
         organization: "Aalto University"
       - name: Karel van der Waarde
