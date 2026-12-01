@@ -2,9 +2,9 @@
 name: Registration page
 intro: Registration for Information+ 2027 opens on 1 February 2027. Fees depend on your registration category and on the income group of the country of your main affiliation.
 keyDates:
-  - label: Registration opens
+  - label: Opens
     date: 1 February 2027
-  - label: Registration closes
+  - label: Closes
     date: 30 May 2027
 cta:
   label: ''
@@ -17,12 +17,12 @@ Payment links will be added to this page when registration opens.
 
 Your fee depends on when you register and on the [income group (see table below)](#income-groups) of the country of your main affiliation. All fees are in euro and include VAT where applicable.
 
-| Category             | High income | Medium income | Low income |
-| -------------------- | ----------- | ------------- | ---------- |
-| Contributor          | €260        | €170          | €90        |
-| Early registration<br>(1 February - 9 April 2027) | €320        | €210          | €110       |
-| Regular registration<br>(10 April - 30 May 2027) | €500        | €325          | €175       |
-| Workshop only        | €50         | €35           | €20        |
+| Category                                          | High income | Medium income | Low income |
+| ------------------------------------------------- | ----------- | ------------- | ---------- |
+| Contributor                                       | € 260        | € 170          | € 90        |
+| Early registration<br>(1 February - 9 April 2027) | € 320        | € 210          | € 110       |
+| Regular registration<br>(10 April - 30 May 2027)  | € 500        | € 325          | € 175       |
+| Workshop only                                     | € 50         | € 35           | € 20        |
 
 ### Students
 
@@ -30,20 +30,20 @@ Bachelor's, master's and PhD students can register at the student fee. You need 
 
 Students from low-income countries pay the low-income fee listed in the table above.
 
-| Category                      | Fee  |
-| ----------------------------- | ---- |
-| Student, early registration<br>(1 February - 9 April 2027) | €180 |
-| Student, regular registration<br>(10 April - 30 May 2027) | €220 |
-| Student, workshop only        | €25  |
+| Category                                                   | Fee  |
+| ---------------------------------------------------------- | ---- |
+| Student, early registration<br>(1 February - 9 April 2027) | € 180 |
+| Student, regular registration<br>(10 April - 30 May 2027)  | € 220 |
+| Student, workshop only                                     | € 25  |
 
 ### Social dinner
 
 The social dinner is not included in the registration fee. Tickets are sold separately, at the same price for everyone, students included. You can buy more than one ticket.
 
-| Ticket bought during        | Price |
-| --------------------------- | ----- |
-| Early registration period<br>(1 February - 9 April 2027) | €90   |
-| Regular registration period<br>(10 April - 30 May 2027) | €110  |
+| Ticket bought during                                     | Price |
+| -------------------------------------------------------- | ----- |
+| Early registration period<br>(1 February - 9 April 2027) | € 90   |
+| Regular registration period<br>(10 April - 30 May 2027)  | € 110  |
 
 ## Which fee applies to you
 

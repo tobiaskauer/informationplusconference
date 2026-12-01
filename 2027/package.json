@@ -16,6 +16,7 @@
     "deploy:preview": "bash scripts/deploy-preview.sh"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "^0.4.10",
     "astro": "^7.2.9",
     "gsap": "^3.15.0",
     "marked": "^16.4.2",

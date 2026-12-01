@@ -66,15 +66,16 @@ const submitLabel = submit?.label?.trim() || 'Submit';
     )
   )}
 
-  <div class="prose call-body">
-    {intro && <p>{intro}</p>}
+  {intro && <div class="prose call-intro"><p>{intro}</p></div>}
+
+  <div class="prose page-content">
     <Content />
   </div>
 
   {/* Same roster as the homepage "Conference organizers" section. */}
   {contacts.length > 0 && (
     <section class="organizers">
-      <h2 class="section-title"><Icon name="users" />Contacts</h2>
+      <h2 class="section-title"><Icon name="mail" />Contacts</h2>
       <div class="organizer-groups">
         {contacts.map((group) => (
           <section class="organizer-group">
@@ -111,8 +112,8 @@ const submitLabel = submit?.label?.trim() || 'Submit';
   /* Keep the icon on the first line when a long date wraps on mobile. */
   .call-dates :global(.meta-item) { align-items: flex-start; }
   .call-dates :global(.meta-item .pa-icon) { margin-top: 0.1em; }
-  .call-actions { margin: 0 0 48px; }
-  .call-body { margin-top: 48px; }
-  .call-actions + .call-body { margin-top: 0; }
+  .call-actions { margin: 0; }
+  .call-intro { margin-top: 48px; }
+  .call-intro :global(p) { margin: 0; }
   .call-contact-email { margin: -8px 0 12px; font-family: var(--mono); font-size: 14px; }
 </style>

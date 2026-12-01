@@ -33,6 +33,11 @@ npm run check
 npm run build
 ```
 
+The build checks every rendered icon and automatically copies any missing SVG
+from the locally installed icon package into `2027/src/icons/`. Include these
+new files in your commit so icons from a local Pro upgrade remain available on
+GitHub Actions after `npm ci`. Existing vendored icons are preserved.
+
 Content is stored as Markdown in `2027/src/content/`. TinaCMS is local-only and
 is available at `http://localhost:4321/admin/index.html` while `npm run dev` is
 running. Build output in `2027/dist/` is generated and must not be committed.

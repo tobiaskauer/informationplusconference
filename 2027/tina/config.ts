@@ -843,7 +843,7 @@ export default defineConfig({
               },
             ],
           },
-          { type: 'rich-text', name: 'body', label: 'Full call text', isBody: true },
+          { type: 'rich-text', name: 'body', label: 'Page content', isBody: true },
         ],
       },
 
@@ -898,7 +898,7 @@ export default defineConfig({
               { type: 'string', name: 'href', label: 'Link' },
             ],
           },
-          { type: 'rich-text', name: 'body', label: 'Page text', isBody: true },
+          { type: 'rich-text', name: 'body', label: 'Page content', isBody: true },
         ],
       },
 

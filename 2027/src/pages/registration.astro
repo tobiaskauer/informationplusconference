@@ -26,7 +26,7 @@ const ctaHref = page?.data.cta?.href?.trim();
     <div class="meta-list registration-dates">
       {keyDates.map((item) => (
         <span class="meta-item">
-          <Icon name="calendar" />
+          <Icon name={/\bopen/i.test(item.label) ? 'calendar-left' : /\bclos/i.test(item.label) ? 'calendar-right' : 'calendar'} />
           <span>{item.label}: {item.date}</span>
         </span>
       ))}
@@ -34,7 +34,7 @@ const ctaHref = page?.data.cta?.href?.trim();
   )}
 
   {Content && (
-    <div class="prose">
+    <div class="prose page-content">
       <Content />
     </div>
   )}
