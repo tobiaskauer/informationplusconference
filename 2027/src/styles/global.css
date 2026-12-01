@@ -1017,7 +1017,8 @@ a.card:hover {
   font-family: var(--rd-70);
   font-weight: 700;
 }
-.home-intro-word {
+.home-intro-word,
+.home-intro-phrase {
   display: inline-block;
   white-space: nowrap;
   will-change: transform, opacity, filter;
@@ -1060,10 +1061,6 @@ a.card:hover {
   padding: 0;
 }
 .organizer-person {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 20px;
   padding: 6px 0;
 }
 .organizer-person p {
@@ -1073,9 +1070,11 @@ a.card:hover {
 .organizer-organization { color: var(--muted); }
 .organizer-links {
   display: inline-flex;
-  flex: none;
   align-items: center;
   gap: 12px;
+  margin-inline-start: 8px;
+  /* Center the 20px icons on the font's capital letters. */
+  vertical-align: calc(0.5cap - 10px);
 }
 .organizer-links a {
   display: inline-flex;
@@ -1175,13 +1174,6 @@ del {
   color: var(--muted);
   text-decoration-thickness: 1.5px;
 }
-/* The homepage intro animation wraps each word in an inline-block, and
-   text-decoration does not propagate into inline-blocks: strike each word. */
-del .home-intro-word {
-  text-decoration: line-through;
-  text-decoration-thickness: 1.5px;
-}
-
 /* Prose (rendered markdown bodies) */
 .prose { max-width: 700px; }
 .prose :is(h2, h3) { margin-top: 28px; }

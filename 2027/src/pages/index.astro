@@ -167,31 +167,31 @@ const homepageSections = (homepageLayout?.data.sections ?? []).filter(
                         <span class="organizer-name">{person.name}</span>
                         <span class="organizer-separator" aria-hidden="true">, </span>
                         <span class="organizer-organization">{person.organization}</span>
+                        {(person.linkedin || person.website) && (
+                          <span class="organizer-links">
+                            {person.linkedin && (
+                              <a
+                                href={person.linkedin}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`${person.name} on LinkedIn`}
+                              >
+                                <Icon name="linkedin" />
+                              </a>
+                            )}
+                            {person.website && (
+                              <a
+                                href={person.website}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`${person.name}'s website`}
+                              >
+                                <Icon name="external-link" />
+                              </a>
+                            )}
+                          </span>
+                        )}
                       </p>
-                      {(person.linkedin || person.website) && (
-                        <span class="organizer-links">
-                          {person.linkedin && (
-                            <a
-                              href={person.linkedin}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              aria-label={`${person.name} on LinkedIn`}
-                            >
-                              <Icon name="linkedin" />
-                            </a>
-                          )}
-                          {person.website && (
-                            <a
-                              href={person.website}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              aria-label={`${person.name}'s website`}
-                            >
-                              <Icon name="external-link" />
-                            </a>
-                          )}
-                        </span>
-                      )}
                     </li>
                   ))}
                 </ul>
@@ -344,15 +344,26 @@ const homepageSections = (homepageLayout?.data.sections ?? []).filter(
 
       if (!intro || !introProse || !introBlocks.length) return;
 
-      // The Prato in Fiera treatment is word-based, not character-based.
-      // Keeping each word intact preserves normal line wrapping.
-      const wordGroups = introBlocks.map((block) =>
+      // Reveal ordinary words individually, but keep decorated phrases intact
+      // so underlines and strikethroughs include their spaces.
+      const animationUnitSelector = '.home-intro-word, .home-intro-phrase';
+      const wordGroups = introBlocks.map((block) => {
+        const phrases = Array.from(block.querySelectorAll<HTMLElement>('a, del, s, u'))
+          .filter((element) => !element.parentElement?.closest('a, del, s, u'));
+        phrases.forEach((element) => element.classList.add('home-intro-phrase'));
+
         SplitText.create(block, {
           type: 'words',
           wordsClass: 'home-intro-word',
           aria: 'none',
-        }).words
-      );
+          ignore: phrases,
+        });
+
+        // SplitText may fold an adjacent ignored phrase into a word. Animate
+        // only outermost units, in document order, to avoid double transforms.
+        return Array.from(block.querySelectorAll<HTMLElement>(animationUnitSelector))
+          .filter((element) => !element.parentElement?.closest(animationUnitSelector));
+      });
       const words = wordGroups.flat();
 
       gsap.set(words, {

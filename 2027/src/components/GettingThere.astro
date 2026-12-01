@@ -5,7 +5,7 @@ import Icon from './Icon.astro';
 // Hardcoded, reusable directions block (shown on /venue and each room page).
 const modes = [
   {
-    icon: 'directions',
+    icon: 'train',
     label: 'By train',
     text: 'Take a train to Milano Bovisa Politecnico station, then walk for approximately 6 minutes towards Via Durando.',
     links: [
@@ -20,7 +20,7 @@ const modes = [
     links: [{ label: 'ATM', href: 'https://www.atm.it/en/Pages/default.aspx' }],
   },
   {
-    icon: 'directions',
+    icon: 'subway',
     label: 'By metro',
     text: 'The nearest metro station to the campus is Dergano, on the yellow line (M3). It is approximately 2 km from the campus and a 15-minute walk away.',
     links: [{ label: 'ATM', href: 'https://www.atm.it/en/Pages/default.aspx' }],
@@ -53,7 +53,7 @@ const modes = [
     target="_blank"
     rel="noopener noreferrer"
   >
-    Getting there <Icon name="external-link" />
+    Open Google Maps <Icon name="external-link" />
   </a>
 
   <dl class="gt-modes">
