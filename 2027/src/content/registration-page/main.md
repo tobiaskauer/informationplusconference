@@ -11,7 +11,7 @@ cta:
   href: ''
 ---
 
-Payment links will be added to this page when registration opens.
+{{ Callout text="Payment links will be added to this page when registration opens." }}
 
 ## Fees
 
@@ -20,8 +20,8 @@ Your fee depends on when you register and on the [income group (see table below)
 | Category                                          | High income | Medium income | Low income |
 | ------------------------------------------------- | ----------- | ------------- | ---------- |
 | Contributor                                       | € 260        | € 170          | € 90        |
-| Early registration<br>(1 February - 9 April 2027) | € 320        | € 210          | € 110       |
-| Regular registration<br>(10 April - 30 May 2027)  | € 500        | € 325          | € 175       |
+| Early registration<br />(1 February - 9 April 2027) | € 320        | € 210          | € 110       |
+| Regular registration<br />(10 April - 30 May 2027)  | € 500        | € 325          | € 175       |
 | Workshop only                                     | € 50         | € 35           | € 20        |
 
 ### Students
@@ -32,8 +32,8 @@ Students from low-income countries pay the low-income fee listed in the table ab
 
 | Category                                                   | Fee  |
 | ---------------------------------------------------------- | ---- |
-| Student, early registration<br>(1 February - 9 April 2027) | € 180 |
-| Student, regular registration<br>(10 April - 30 May 2027)  | € 220 |
+| Student, early registration<br />(1 February - 9 April 2027) | € 180 |
+| Student, regular registration<br />(10 April - 30 May 2027)  | € 220 |
 | Student, workshop only                                     | € 25  |
 
 ### Social dinner
@@ -42,8 +42,8 @@ The social dinner is not included in the registration fee. Tickets are sold sepa
 
 | Ticket bought during                                     | Price |
 | -------------------------------------------------------- | ----- |
-| Early registration period<br>(1 February - 9 April 2027) | € 90   |
-| Regular registration period<br>(10 April - 30 May 2027)  | € 110  |
+| Early registration period<br />(1 February - 9 April 2027) | € 90   |
+| Regular registration period<br />(10 April - 30 May 2027)  | € 110  |
 
 ## Which fee applies to you
 

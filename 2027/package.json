@@ -26,6 +26,7 @@
     "@astrojs/check": "^0.9.10",
     "@tinacms/cli": "^2.5.6",
     "@types/node": "^22.20.0",
+    "parse-entities": "^4.0.1",
     "tinacms": "^3.11.0",
     "typescript": "^5.7.0"
   }

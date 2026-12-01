@@ -1,4 +1,5 @@
 import { defineConfig } from 'tinacms';
+import { calloutTemplate, pageContentToolbar } from './callout.mjs';
 
 const navigationIconOptions = [
   { label: 'Calendar', value: 'calendar' },
@@ -843,7 +844,13 @@ export default defineConfig({
               },
             ],
           },
-          { type: 'rich-text', name: 'body', label: 'Page content', isBody: true },
+          {
+            type: 'rich-text', name: 'body', label: 'Page content', isBody: true,
+            description: 'Use Embed → Callout in the toolbar to insert an information box.',
+            templates: [calloutTemplate],
+            parser: { type: 'mdx' },
+            overrides: { toolbar: pageContentToolbar },
+          },
         ],
       },
 
@@ -898,7 +905,13 @@ export default defineConfig({
               { type: 'string', name: 'href', label: 'Link' },
             ],
           },
-          { type: 'rich-text', name: 'body', label: 'Page content', isBody: true },
+          {
+            type: 'rich-text', name: 'body', label: 'Page content', isBody: true,
+            description: 'Use Embed → Callout in the toolbar to insert an information box.',
+            templates: [calloutTemplate],
+            parser: { type: 'mdx' },
+            overrides: { toolbar: pageContentToolbar },
+          },
         ],
       },
 

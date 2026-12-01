@@ -273,7 +273,7 @@ body::before {
 }
 html[data-grid="off"] body::before { display: none; }
 
-a { color: var(--accent); text-decoration: none; }
+a { color: var(--accent); text-decoration: none; text-underline-offset: 4px; }
 a:hover { color: var(--accent-hover); text-decoration: underline; }
 
 h1, h2, h3 {
@@ -840,7 +840,7 @@ main.main-flush-top { padding-top: 0; }
 /* Interactive meta items (e.g. a session's room link) are underlined so they're
    distinguishable from static meta without relying on color alone. The label is
    wrapped in a span because text-decoration doesn't apply to the inline-flex. */
-a.meta-item span { text-decoration: underline; text-underline-offset: 4px; }
+a.meta-item span { text-decoration: underline; }
 /* Underline lives on the span; keep the anchor itself from adding a second one
    (the global a:hover underline) on hover. */
 a.meta-item:hover { color: var(--accent); text-decoration: none; }
@@ -1184,6 +1184,30 @@ del {
 .prose :is(h2, h3) { margin-top: 28px; }
 .prose a { text-decoration: underline; }
 .prose strong { color: var(--accent); }
+/* Information callouts inserted through Tina's Embed toolbar menu. */
+.prose .callout {
+  --callout-padding: clamp(20px, 2vw, 24px);
+  position: relative;
+  margin: 24px 0;
+  padding: var(--callout-padding) var(--callout-padding) var(--callout-padding) calc(var(--callout-padding) + 40px);
+  border: 1px solid color-mix(in oklab, var(--accent) 25%, var(--border));
+  background: color-mix(in oklab, var(--accent) 6%, var(--surface));
+  color: var(--text);
+  font-style: normal;
+}
+.prose .callout::before {
+  content: '';
+  position: absolute;
+  left: var(--callout-padding);
+  top: calc(var(--callout-padding) + (1.65em - 24px) / 2);
+  width: 24px;
+  height: 24px;
+  background: var(--accent);
+  -webkit-mask: url('../icons/circle-info.svg') center / contain no-repeat;
+  mask: url('../icons/circle-info.svg') center / contain no-repeat;
+}
+.prose .callout > :first-child { margin-top: 0; }
+.prose .callout > :last-child { margin-bottom: 0; }
 /* Links to a section further down the same page (href="#…") get the
    pixelarticons arrow-down, drawn as a mask so it follows the link color. */
 .prose a[href^="#"]::after {
@@ -1324,7 +1348,7 @@ del {
    alignment and sits level with the description. */
 .gt-mode-label .pa-icon { width: 26px; height: 26px; vertical-align: middle; margin-right: 10px; }
 .gt-mode-text { margin: 0; color: var(--text); font-size: 17px; line-height: 1.5; }
-.gt-mode-text a { text-decoration: underline; text-underline-offset: 3px; }
+.gt-mode-text a { text-decoration: underline; }
 .gt-external-link { position: relative; padding-right: 27px; white-space: nowrap; }
 .gt-external-link .pa-icon {
   position: absolute;

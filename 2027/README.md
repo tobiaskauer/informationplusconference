@@ -66,6 +66,11 @@ production settings, and the handover procedure for the next edition.
 Schema is defined twice intentionally: `tina/config.ts` (editor) and
 `src/content.config.ts` (build). Keep them in sync when adding fields.
 
+In the **Page content** field on Registration and call pages, choose
+**Embed → Callout** in the rich-text toolbar and fill in **Text**. It renders
+with a `circle-info` icon, subtle background and border. Quote formatting remains
+a normal quotation. Callouts are saved as `{{ Callout text="Your notice" }}`.
+
 The dither effect also has two implementations by design. `heroDither.ts` and
 `mediaDither.ts` render moving media with WebGL; `stillDither.ts` mirrors the
 same visual rules on a 2D canvas for PNG and SVG export. When changing the
