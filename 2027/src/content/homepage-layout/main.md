@@ -187,7 +187,7 @@ sections:
       - name: Tica Lin
         organization: "Dolby"
       - name: Tatiana Losev
-        organization: "Simon Fraser University"
+        organization: "University of Calgary"
       - name: Yanni Loukissas
         organization: "Georgia Tech"
       - name: Luiz Ludwig
