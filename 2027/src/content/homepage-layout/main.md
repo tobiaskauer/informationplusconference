@@ -93,6 +93,8 @@ sections:
         organization: "Data artist, lecturer, author, founder NECESSITY.INK"
       - name: Antonella Autuori
         organization: "University of Applied Sciences and Arts of Southern Switzerland; RMIT University Melbourne"
+      - name: "Attila Bátorfy"
+        organization: "Eötvös Loránd University, Budapest"
       - name: Dina Benbrahim
         organization: "University of Connecticut"
       - name: Andrea Benedetti
