@@ -770,7 +770,7 @@ export default defineConfig({
             type: 'string',
             name: 'status',
             label: 'Status',
-            description: 'The submit button is shown only while the call is open.',
+            description: 'The submit button is shown only while the call is open. When closed, a notice appears above the text.',
             options: [
               { label: 'Open', value: 'open' },
               { label: 'Coming soon', value: 'upcoming' },

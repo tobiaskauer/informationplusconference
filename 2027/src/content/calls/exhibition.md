@@ -1,7 +1,7 @@
 ---
 title: Call for Exhibition
 order: 3
-status: open
+status: closed
 intro: 'Information+ 2027 invites artists, designers, researchers, practitioners, and contributors from diverse backgrounds to submit works for an exhibition at Politecnico di Milano during the conference week. We welcome a wide range of perspectives, approaches, and topics, particularly from those who are traditionally underrepresented in data visualization and related fields.'
 submit:
   label: Submit an exhibition proposal

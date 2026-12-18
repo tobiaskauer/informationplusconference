@@ -66,6 +66,14 @@ const submitLabel = submit?.label?.trim() || 'Submit';
     )
   )}
 
+  {status === 'closed' && (
+    <div class="prose call-closed">
+      <div class="callout">
+        <p><strong>This call is closed.</strong> Submissions are no longer accepted. The text of the call remains available below for reference.</p>
+      </div>
+    </div>
+  )}
+
   {intro && <div class="prose call-intro"><p>{intro}</p></div>}
 
   <div class="prose page-content">

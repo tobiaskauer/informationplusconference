@@ -5,7 +5,7 @@ hero:
   intro: |
     Save the date and join us for three days of presentations, talks, workshop and exhibition pieces around interdisciplinary practices in information design and visualization.
 
-    **Deadlines extended:** submissions for all three calls are now open until **29 November 2026, 23:59 AoE**.
+    **The calls for submissions are now closed.** Thank you to everyone who submitted a proposal. The selected contributions will be announced in **February 2027**.
   primaryCta:
     label: Save the date
     href: /conference.ics
@@ -26,7 +26,7 @@ sections:
 
       Information+ 2027 welcomes submissions that embrace critical insights, provocations, theories, practices, and experiences within information design and data visualization and their applications. We invite contributions from design practitioners as well as voices from the humanities, sciences, and other fields, academic and non-academic alike.
 
-      Contributions fall into three categories: **[Presentations](/call-for-submissions/presentation)**, **[Workshops & Activities](/call-for-submissions/workshop)**, and **[Exhibition Pieces](/call-for-submissions/exhibition)**, open to proposals from any relevant area of research, practice, or pedagogy. **The calls for submissions are now open, and the deadlines have been extended:** proposals for all three calls can be submitted until ~~22 November~~ **29 November 2026, 23:59 AoE**; the abstract deadline for presentations moves from ~~13 November~~ to **19 November 2026, 23:59 AoE**.
+      Contributions fall into three categories: **[Presentations](/call-for-submissions/presentation)**, **[Workshops & Activities](/call-for-submissions/workshop)**, and **[Exhibition Pieces](/call-for-submissions/exhibition)**, open to proposals from any relevant area of research, practice, or pedagogy. **The calls for submissions are now closed.** Thank you to everyone who submitted a proposal. The selected contributions will be announced in **February 2027**.
     _template: introduction
   - enabled: true
     heading: Conference organizers
